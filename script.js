@@ -311,7 +311,7 @@ function showText(which) {
     popupTitle.textContent = "Why is it called fission";
     popupText.innerHTML =
       "<img src='art/peanut.png' alt='uranium stretching right before it splits in two'>" +
-      "<p>So its Christmas 1938 right? Some gal goes on a walk with her nephew in like Sweden because its snowing and they like the snow. I dont know why</p>" +
+      "<p>So its Christmas 1938 right? Some gal (lise Meitner) goes on a walk with her nephew (Otto Frisch) in like Sweden because its snowing and they like the snow. I dont know why</p>" +
       "<p>While doodling on scraps of paper they figured out you can <b>split the uranium atom in two</b>. Who would have guessed doodling leads to a major scientific discovery?</p>" +
       "<p>But now it needs a name. Look at the diagram very carefully, it looks like the mitosis from high school. So the nephew asked a biologist and the biologist said <b>fission</b>, borrowed from bacteria</p>";
   } else if (which == "2") {
@@ -363,7 +363,7 @@ function showText(which) {
   } else if (which == "retry") {
     popupTitle.textContent = "You melted it";
     popupText.innerHTML =
-      "<p>Hey buddy, so you know what you did there? Im pretty sure you made the local area and the biodiversity <b>uninhabitable</b> for a couple of years. This will be felt down family trees for years</p>" +
+      "<p>Hey buddy, so you know what you did there? Im pretty sure you made the local area and the biodiversity <b>uninhabitable</b> for a couple of decades. This will be felt down the area for years</p>" +
       "<p>It got past <b>2850 degrees</b> so the fuel is now melting</p>" +
       "<p>So yeah sleep tight tonight knowing what you did</p>";
     nextBtn.textContent = "Try again";
