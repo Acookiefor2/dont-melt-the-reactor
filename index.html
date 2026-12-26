@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dont melt the reactor</title>
+  <link rel="icon" href="art/atom.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game">
+
+    <div id="screen">
+      <!-- its 2000 wide but i draw like its 1000, otherwise the text was blurry -->
+      <canvas id="canvas" width="2000" height="1200"></canvas>
+
+      <button id="soundBtn">Sound on</button>
+
+      <!-- the text box that pops up between chapters -->
+      <div id="popup">
+        <h1 id="popupTitle"></h1>
+        <div id="popupText"></div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="scramBtn" aria-label="SCRAM button"><img src="art/scram.png" alt=""></button>
+
+      <div id="middle">
+        <p id="caption" aria-live="polite">loading...</p>
+        <div id="sliderBox">
+          <label for="slider">Control rods <b id="sliderNumber">90% in</b></label>
+          <input type="range" id="slider" min="0" max="1" step="0.01" value="0.9">
+          <div id="sliderWords"><span>pulled out = hotter</span><span>pushed in = colder</span></div>
+        </div>
+        <!-- only for free play at the end -->
+        <div id="freeButtons">
+          <button id="pumpBtn">Turn pumps off</button>
+          <button id="jamBtn">Jam a rod</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+      </div>
+
+      <button id="nextBtn">Next</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
